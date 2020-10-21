@@ -26,13 +26,12 @@
 ## Configuration
 
 [Web Interface](configuration-webInterface)  
+[Update](configuration-update)  
 
 ## Hardware
 [Dock](hardware-dock)  
 [Remote](hardware-remote)  
 Supported IR Extenders  
-
-## Software
 
 ## Remote Software
 [Remote Software](https://github.com/YIO-Remote/remote-software)  
@@ -54,6 +53,7 @@ Supported IR Extenders
 [Roon](integration-roon)  
 [Spotify](integration-spotify)  
 [YIO Dock](integration-YIOdock)  
+[Update](integration-update)  
 
 ## Developers
 
