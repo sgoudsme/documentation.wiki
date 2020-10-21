@@ -5,8 +5,6 @@
 [Dock](info-Dock)  
 [FAQ](FAQ)  
 [Supporters](Project-supporters)  
-[Remote Firmware](https://github.com/YIO-Remote/remote-os/releases)  
-[Dock Firmware](https://github.com/YIO-Remote/dock-software/releases)  
 
 ## YIO Social
 
@@ -30,10 +28,22 @@
 [Web Interface](configuration-webInterface)  
 
 ## Hardware
-
 [Dock](hardware-dock)  
 [Remote](hardware-remote)  
 Supported IR Extenders  
+
+## Software
+
+## Remote Software
+[Remote Software](https://github.com/YIO-Remote/remote-software)  
+[Update](remote-software-update)  
+
+## Remote OS
+[Remote Os](https://github.com/YIO-Remote/remote-os/releases)  
+
+## Dock Firmware
+[Dock Firmware](https://github.com/YIO-Remote/dock-software/releases)  
+[Update](dock-firmware-update)  
 
 ## Integrations
 
