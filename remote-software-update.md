@@ -1,7 +1,7 @@
 
 
 ### Manualy updating remote software
-To manually update the firmware, an update script is created.
+To manually update the remote software, an update script is created.
 Steps to update the software:
 * SSH into the pi. (see [SSH/SCP](Access-ssh-scp))
 * Check if there is any update available with: `/opt/yio/scripts/update.sh -r`
