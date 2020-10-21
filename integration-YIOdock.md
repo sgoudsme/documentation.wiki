@@ -5,7 +5,7 @@ There is no need to configure anything from user side.
 **Please be warned that this is a bit complicated at the moment as it is NOT finished. Only proceed if you know what you are doing and not just blindly follow the instructions.**
 
 **First you need to update the dock firmware:**
-Download the firmware from: [https://github.com/YIO-Remote/dock-software/releases/download/v0.1.0/YIO-dock-software-v0.1.0.zip 13](https://github.com/YIO-Remote/dock-software/releases/download/v0.1.0/YIO-dock-software-v0.1.0.zip)
+Download the firmware from: [https://github.com/YIO-Remote/dock-software/releases/download/v0.1.0/YIO-dock-software-v0.1.0.zip](https://github.com/YIO-Remote/dock-software/releases/download/v0.1.0/YIO-dock-software-v0.1.0.zip)
 
 Update the dock firmware as described here: [Update Dock firmware](dock-firmware-update)
 
